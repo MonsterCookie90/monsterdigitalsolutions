@@ -21,3 +21,5 @@
 .kc-article p{line-height:1.6;margin:12px 0 3px}
 #kc-action-message[hidden]{display:none}
 @media(max-width:850px){.kc-feature-grid{grid-template-columns:1fr}}
+
+.kc-access{margin-top:24px;padding-top:20px;border-top:1px solid #28516a}.kc-access h2{font-size:20px;margin:0 0 12px}.kc-access label{display:grid;gap:7px;margin:12px 0}.kc-access input{width:100%;padding:12px;border:1px solid #405365;background:#132638;color:#b1bbcb;border-radius:8px}.kc-access input:disabled{opacity:.7}.kc-access .kc-register-disabled:disabled{background:#263746;color:#aab8c5;border-color:#536475;opacity:1}.kc-access-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}.kc-access-grid article{padding:14px;border:1px solid #28516a;border-radius:10px;background:#08283c}.kc-access-grid p{margin:6px 0 0;font-size:13px}

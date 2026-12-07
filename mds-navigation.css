@@ -13,3 +13,5 @@
 .mds-global-nav .mds-nav-toggle{display:none;background:transparent;border:1px solid #235c81;color:white;border-radius:8px;padding:8px 12px;font-size:22px;cursor:pointer}
 .mds-global-nav a:focus-visible,.mds-global-nav button:focus-visible{outline:2px solid #00bfff;outline-offset:3px}
 @media(max-width:1080px){.mds-global-nav .mds-nav-toggle{display:block}.mds-global-nav .mds-nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#03101f;border-bottom:1px solid #174c72;padding:15px 5vw 24px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 12px 24px #0009}.mds-global-nav .mds-nav-links.mds-open{display:flex}.mds-global-nav .mds-nav-links>a{padding:11px 8px}.mds-global-nav .mds-nav-cta{margin-top:10px}}
+
+@media(min-width:1081px) and (max-width:1450px){.mds-global-nav .mds-nav-links{gap:10px}.mds-global-nav .mds-nav-links>a:not(.mds-nav-cta){font-size:14px}.mds-global-nav .mds-nav-brand img{width:130px}}
